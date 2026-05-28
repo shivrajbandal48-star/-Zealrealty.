@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ZEALREALTY — Building Navi Mumbai's Future</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Poppins:wght@200;300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">ZR</div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+      <div class="loader-text">ZEALREALTY</div>
+    </div>
+  </div>
+
+  <!-- CURSOR -->
+  <div id="cursor"></div>
+  <div id="cursor-follower"></div>
+
+  <!-- WHATSAPP BUTTON -->
+  <a href="https://wa.me/917718015434" target="_blank" class="whatsapp-btn" title="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <span class="logo-zeal">ZEAL</span><span class="logo-realty">REALTY</span>
+      </div>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#vision">Vision</a>
+        <a href="#trust">Trust</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </div>
+      <div class="nav-hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-menu-inner">
+      <a href="#about" class="mobile-link">About</a>
+      <a href="#services" class="mobile-link">Services</a>
+      <a href="#projects" class="mobile-link">Projects</a>
+      <a href="#vision" class="mobile-link">Vision</a>
+      <a href="#trust" class="mobile-link">Trust</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+    </div>
+  </div>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section id="hero">
+    <canvas id="heroCanvas"></canvas>
+    <div class="hero-overlay"></div>
+    <div class="particles-container" id="particles"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge">Est. 1984 · Navi Mumbai</div>
+      <h1 class="hero-headline">
+        <span class="line">Building</span>
+        <span class="line gold">Navi Mumbai's</span>
+        <span class="line">Future.</span>
+      </h1>
+      <p class="hero-sub">40+ Years of Land Expertise in Navi Mumbai</p>
+      <p class="hero-desc">Connecting Landowners, Societies & Developers With<br>High-Value Redevelopment Opportunities.</p>
+      <div class="hero-buttons">
+        <a href="#contact" class="btn-gold">Contact Us</a>
+        <a href="#projects" class="btn-outline">View Projects</a>
+      </div>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat-card glass-card">
+        <div class="stat-icon">⬡</div>
+        <div class="stat-number" data-target="40">0</div>
+        <div class="stat-label">Years Experience</div>
+      </div>
+      <div class="stat-card glass-card">
+        <div class="stat-icon">◈</div>
+        <div class="stat-number">10L+</div>
+        <div class="stat-label">Sq Ft Delivered</div>
+      </div>
+      <div class="stat-card glass-card">
+        <div class="stat-icon">◉</div>
+        <div class="stat-number">★</div>
+        <div class="stat-label">Trusted Redevelopment Experts</div>
+      </div>
+    </div>
+
+    <div class="hero-scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>Scroll to Explore</span>
+    </div>
+  </section>
+
+  <!-- MARQUEE TAGLINE STRIP -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>Building Navi Mumbai's Future</span>
+      <span class="dot">✦</span>
+      <span>Where Land Meets Opportunity</span>
+      <span class="dot">✦</span>
+      <span>Trusted Redevelopment Experts</span>
+      <span class="dot">✦</span>
+      <span>40 Years of Real Estate Excellence</span>
+      <span class="dot">✦</span>
+      <span>Transforming Land Into Landmarks</span>
+      <span class="dot">✦</span>
+      <span>Building Navi Mumbai's Future</span>
+      <span class="dot">✦</span>
+      <span>Where Land Meets Opportunity</span>
+      <span class="dot">✦</span>
+      <span>Trusted Redevelopment Experts</span>
+      <span class="dot">✦</span>
+      <span>40 Years of Real Estate Excellence</span>
+      <span class="dot">✦</span>
+      <span>Transforming Land Into Landmarks</span>
+      <span class="dot">✦</span>
+    </div>
+  </div>
+
+  <!-- ========== ABOUT SECTION ========== -->
+  <section id="about">
+    <div class="section-container">
+      <div class="section-label">Who We Are</div>
+      <h2 class="section-title reveal">Four Decades of<br><em>Real Estate Mastery</em></h2>
+
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>With over four decades of experience in Navi Mumbai's real estate and land sector, we specialize in land acquisition, redevelopment consulting, joint ventures, and builder-developer collaborations.</p>
+          <p>Over the years, we have successfully facilitated and delivered more than <strong>10 lakh sq. ft. of land</strong> for development projects across Navi Mumbai.</p>
+          <p>Our deep market understanding, local connections, and transparent approach help landowners, societies, and developers unlock the true value of their properties.</p>
+          <p>Today, we are expanding into redevelopment and development projects with a vision to create modern, sustainable, and high-value residential and commercial spaces.</p>
+          <div class="about-quote">
+            <blockquote>"Transforming Land Into Landmarks."</blockquote>
+          </div>
+        </div>
+
+        <div class="about-right reveal">
+          <div class="about-visual">
+            <div class="city-map-3d" id="cityMap"></div>
+            <div class="about-counters">
+              <div class="counter-item">
+                <span class="counter" data-target="40">0</span><span class="counter-plus">+</span>
+                <div class="counter-label">Years in Real Estate</div>
+              </div>
+              <div class="counter-item">
+                <span class="counter">10L+</span>
+                <div class="counter-label">Sq Ft Delivered</div>
+              </div>
+              <div class="counter-item">
+                <span class="counter" data-target="500">0</span><span class="counter-plus">+</span>
+                <div class="counter-label">Projects Facilitated</div>
+              </div>
+              <div class="counter-item">
+                <span class="counter" data-target="100">0</span><span class="counter-plus">%</span>
+                <div class="counter-label">Client Satisfaction</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TIMELINE -->
+      <div class="timeline-section">
+        <div class="section-label" style="text-align:center; margin-bottom: 3rem;">Our Journey</div>
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-year">1984</div>
+            <div class="timeline-content glass-card">
+              <h4>Founded</h4>
+              <p>Established in Navi Mumbai with a vision to transform local real estate landscape.</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-year">1995</div>
+            <div class="timeline-content glass-card">
+              <h4>First Major Land Deal</h4>
+              <p>Facilitated landmark land acquisition projects across Navi Mumbai's emerging sectors.</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-year">2005</div>
+            <div class="timeline-content glass-card">
+              <h4>Redevelopment Focus</h4>
+              <p>Expanded into society redevelopment and joint venture consulting across the region.</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-year">2015</div>
+            <div class="timeline-content glass-card">
+              <h4>10 Lakh Sq Ft Milestone</h4>
+              <p>Crossed the landmark of 10 lakh sq. ft. of land successfully delivered for development.</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-year">2024+</div>
+            <div class="timeline-content glass-card">
+              <h4>New Era of Development</h4>
+              <p>Expanding into direct development projects — building future-ready residential & commercial spaces.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES SECTION ========== -->
+  <section id="services">
+    <div class="services-bg-text">SERVICES</div>
+    <div class="section-container">
+      <div class="section-label">What We Do</div>
+      <h2 class="section-title reveal">Comprehensive Real Estate<br><em>Solutions</em></h2>
+      <p class="section-desc reveal">End-to-end expertise across every facet of Navi Mumbai's real estate landscape.</p>
+
+      <div class="services-grid">
+        <div class="service-card reveal" data-delay="0">
+          <div class="service-icon">
+            <svg viewBox="0 0 40 40"><path d="M5 35V15l15-10 15 10v20H25V22h-10v13H5z" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+          </div>
+          <div class="service-number">01</div>
+          <h3>Land Acquisition & Land Deals</h3>
+          <p>Expert facilitation of land transactions across Navi Mumbai's prime sectors and emerging zones.</p>
+          <div class="service-line"></div>
+        </div>
+        <div class="service-card reveal" data-delay="100">
+          <div class="service-icon">
+            <svg viewBox="0 0 40 40"><rect x="4" y="4" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="22" y="4" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="4" y="22" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="22" y="22" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+          </div>
+          <div class="service-number">02</div>
+          <h3>Redevelopment Projects</h3>
+          <p>Transforming aging properties into modern, high-value developments with complete project management.</p>
+          <div class="service-line"></div>
+        </div>
+        <div class="service-card reveal" data-delay="200">
+          <div class="service-icon">
+            <svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="15" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 20h16M20 12v16" stroke="currentColor" stroke-width="1.5"/></svg>
+          </div>
+          <div class="service-number">03</div>
+          <h3>Joint Venture Opportunities</h3>
+          <p>Structuring win-win JV agreements between landowners and developers for optimal returns.</p>
+          <div class="service-line"></div>
+        </div>
+        <div class="service-card reveal" data-delay="0">
+          <div class="service-icon">
+            <svg viewBox="0 0 40 40"><path d="M8 32L8 16L20 8L32 16L32 32" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M15 32V22h10v10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+          </div>
+          <div class="service-number">04</div>
+          <h3>Builder & Developer Consulting</h3>
+          <p>Strategic advisory for builders seeking premium land and development opportunities in Navi Mumbai.</p>
+          <div class="service-line"></div>
+        </div>
+        <div class="service-card reveal" data-delay="100">
+          <div class="service-icon">
+            <svg viewBox="0 0 40 40"><path d="M4 36V12L20 4L36 12V36" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 36V24h16v12" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+          </div>
+          <div class="service-number">05</div>
+          <h3>Society Redevelopment</h3>
+          <p>Guiding housing societies through the complexities of redevelopment for maximum benefit.</p>
+          <div class="service-line"></div>
+        </div>
+        <div class="service-card reveal" data-delay="200">
+          <div class="service-icon">
+            <svg viewBox="0 0 40 40"><rect x="4" y="20" width="8" height="16" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="16" y="12" width="8" height="24" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="28" y="4" width="8" height="32" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+          </div>
+          <div class="service-number">06</div>
+          <h3>Plot Aggregation</h3>
+          <p>Strategic consolidation of fragmented plots to create large-scale development opportunities.</p>
+          <div class="service-line"></div>
+        </div>
+        <div class="service-card reveal" data-delay="0">
+          <div class="service-icon">
+            <svg viewBox="0 0 40 40"><path d="M20 4L36 16v20H4V16L20 4z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M14 36V26h12v10" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+          </div>
+          <div class="service-number">07</div>
+          <h3>Real Estate Advisory</h3>
+          <p>In-depth market analysis and investment advisory backed by 40 years of local expertise.</p>
+          <div class="service-line"></div>
+        </div>
+        <div class="service-card reveal" data-delay="100">
+          <div class="service-icon">
+            <svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="3" fill="currentColor"/><circle cx="8" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="32" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="8" cy="28" r="3" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="32" cy="28" r="3" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="11" y1="13" x2="17" y2="18" stroke="currentColor" stroke-width="1"/><line x1="29" y1="13" x2="23" y2="18" stroke="currentColor" stroke-width="1"/><line x1="11" y1="27" x2="17" y2="22" stroke="currentColor" stroke-width="1"/><line x1="29" y1="27" x2="23" y2="22" stroke="currentColor" stroke-width="1"/></svg>
+          </div>
+          <div class="service-number">08</div>
+          <h3>Investor & Builder Connections</h3>
+          <p>Bridging the gap between high-net-worth investors and premium development opportunities.</p>
+          <div class="service-line"></div>
+        </div>
+        <div class="service-card reveal" data-delay="200">
+          <div class="service-icon">
+            <svg viewBox="0 0 40 40"><path d="M4 32L12 8H28L36 32H4z" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="8" y1="20" x2="32" y2="20" stroke="currentColor" stroke-width="1"/></svg>
+          </div>
+          <div class="service-number">09</div>
+          <h3>Project Planning & Feasibility</h3>
+          <p>Comprehensive feasibility studies and project planning for residential and commercial developments.</p>
+          <div class="service-line"></div>
+        </div>
+        <div class="service-card reveal" data-delay="100">
+          <div class="service-icon">
+            <svg viewBox="0 0 40 40"><rect x="4" y="4" width="32" height="32" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 20h16M20 12v16" stroke="currentColor" stroke-width="1.5"/></svg>
+          </div>
+          <div class="service-number">10</div>
+          <h3>Development Management</h3>
+          <p>End-to-end development management ensuring projects are delivered on time, budget and quality.</p>
+          <div class="service-line"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS SECTION ========== -->
+  <section id="projects">
+    <div class="section-container">
+      <div class="section-label">Our Portfolio</div>
+      <h2 class="section-title reveal">Projects That Define<br><em>Navi Mumbai</em></h2>
+
+      <div class="projects-tabs">
+        <button class="tab-btn active" data-tab="ongoing">Ongoing Projects</button>
+        <button class="tab-btn" data-tab="redevelopment">Redevelopment</button>
+        <button class="tab-btn" data-tab="land">Land Opportunities</button>
+        <button class="tab-btn" data-tab="partnerships">Builder Partnerships</button>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid">
+        <!-- Ongoing Projects (default) -->
+        <div class="project-card large reveal" data-category="ongoing">
+          <div class="project-img" style="background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);">
+            <div class="project-3d-scene" id="proj1"></div>
+            <div class="proj-overlay">
+              <div class="proj-tag">Ongoing</div>
+              <h3>Kharghar Residential Tower</h3>
+              <p>Premium 2 & 3 BHK Residences · 45,000 Sq Ft</p>
+            </div>
+          </div>
+        </div>
+        <div class="project-card reveal" data-category="ongoing">
+          <div class="project-img" style="background: linear-gradient(135deg, #2d1b00 0%, #4a2f0a 100%);">
+            <div class="proj-overlay">
+              <div class="proj-tag">Ongoing</div>
+              <h3>Panvel Commercial Hub</h3>
+              <p>Mixed-Use Development · 28,000 Sq Ft</p>
+            </div>
+          </div>
+        </div>
+        <div class="project-card reveal" data-category="ongoing">
+          <div class="project-img" style="background: linear-gradient(135deg, #0d1b2a 0%, #1b263b 100%);">
+            <div class="proj-overlay">
+              <div class="proj-tag">Ongoing</div>
+              <h3>Airoli Tech Park</h3>
+              <p>IT & Commercial Spaces · 60,000 Sq Ft</p>
+            </div>
+          </div>
+        </div>
+        <div class="project-card reveal" data-category="redevelopment">
+          <div class="project-img" style="background: linear-gradient(135deg, #1a0a2e 0%, #2d1b3d 100%);">
+            <div class="proj-overlay">
+              <div class="proj-tag">Redevelopment</div>
+              <h3>Vashi Society Redevelopment</h3>
+              <p>150 Units Redevelopment · Navi Mumbai</p>
+            </div>
+          </div>
+        </div>
+        <div class="project-card large reveal" data-category="redevelopment">
+          <div class="project-img" style="background: linear-gradient(135deg, #0a1628 0%, #1e3a5f 100%);">
+            <div class="proj-overlay">
+              <div class="proj-tag">Redevelopment</div>
+              <h3>Nerul Township Revamp</h3>
+              <p>Complete Society Redevelopment · 80,000 Sq Ft</p>
+            </div>
+          </div>
+        </div>
+        <div class="project-card reveal" data-category="land">
+          <div class="project-img" style="background: linear-gradient(135deg, #1a2a0a 0%, #2d4a1b 100%);">
+            <div class="proj-overlay">
+              <div class="proj-tag">Land Opportunity</div>
+              <h3>Ulwe Premium Land Parcel</h3>
+              <p>2.5 Acres · High FSI Zone</p>
+            </div>
+          </div>
+        </div>
+        <div class="project-card reveal" data-category="land">
+          <div class="project-img" style="background: linear-gradient(135deg, #2a1a0a 0%, #4a3a1b 100%);">
+            <div class="proj-overlay">
+              <div class="proj-tag">Land Opportunity</div>
+              <h3>Taloja Industrial Plot</h3>
+              <p>5 Acres · Commercial Zone</p>
+            </div>
+          </div>
+        </div>
+        <div class="project-card large reveal" data-category="partnerships">
+          <div class="project-img" style="background: linear-gradient(135deg, #28150a 0%, #4a2a10 100%);">
+            <div class="proj-overlay">
+              <div class="proj-tag">Builder Partnership</div>
+              <h3>CBD Belapur JV Project</h3>
+              <p>Joint Venture · Mixed Development · 1.2 Lakh Sq Ft</p>
+            </div>
+          </div>
+        </div>
+        <div class="project-card reveal" data-category="partnerships">
+          <div class="project-img" style="background: linear-gradient(135deg, #0f1a28 0%, #1a2f48 100%);">
+            <div class="proj-overlay">
+              <div class="proj-tag">Builder Partnership</div>
+              <h3>Kopar Khairane Towers</h3>
+              <p>Developer Collaboration · Residential</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== VISION & MISSION ========== -->
+  <section id="vision">
+    <div class="vision-bg-canvas" id="visionCanvas"></div>
+    <div class="section-container">
+      <div class="section-label">Our Purpose</div>
+      <h2 class="section-title reveal" style="text-align:center;">Guided by Vision,<br><em>Driven by Mission</em></h2>
+
+      <div class="vision-grid">
+        <div class="vision-card glass-card reveal">
+          <div class="vision-icon">◈</div>
+          <div class="vision-badge">Vision</div>
+          <h3>Where We're Going</h3>
+          <p>"To become a trusted name in redevelopment and real estate development by creating valuable, future-ready spaces across Navi Mumbai."</p>
+          <div class="vision-glow"></div>
+        </div>
+        <div class="vision-card glass-card reveal" style="animation-delay:0.2s">
+          <div class="vision-icon">◉</div>
+          <div class="vision-badge">Mission</div>
+          <h3>How We Get There</h3>
+          <p>"To help landowners, societies, and developers maximize property value through strategic planning, transparency, and long-term partnerships."</p>
+          <div class="vision-glow"></div>
+        </div>
+      </div>
+
+      <div class="values-strip reveal">
+        <div class="value-item">
+          <div class="value-icon">◆</div>
+          <span>Transparency</span>
+        </div>
+        <div class="value-divider"></div>
+        <div class="value-item">
+          <div class="value-icon">◆</div>
+          <span>Expertise</span>
+        </div>
+        <div class="value-divider"></div>
+        <div class="value-item">
+          <div class="value-icon">◆</div>
+          <span>Integrity</span>
+        </div>
+        <div class="value-divider"></div>
+        <div class="value-item">
+          <div class="value-icon">◆</div>
+          <span>Innovation</span>
+        </div>
+        <div class="value-divider"></div>
+        <div class="value-item">
+          <div class="value-icon">◆</div>
+          <span>Legacy</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TRUST SECTION ========== -->
+  <section id="trust">
+    <div class="section-container">
+      <div class="section-label">Why Choose Us</div>
+      <h2 class="section-title reveal">Built on Trust,<br><em>Proven by Results</em></h2>
+
+      <!-- Testimonials -->
+      <div class="testimonials-slider reveal">
+        <div class="testimonial-track" id="testimonialTrack">
+          <div class="testimonial-card glass-card">
+            <div class="test-stars">★★★★★</div>
+            <p>"ZEALREALTY helped us unlock the true potential of our ancestral land. Their 40 years of market knowledge made the entire process seamless and transparent."</p>
+            <div class="test-author">
+              <div class="test-avatar">RK</div>
+              <div>
+                <strong>Rajesh Kulkarni</strong>
+                <span>Landowner, Kharghar</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card glass-card">
+            <div class="test-stars">★★★★★</div>
+            <p>"As a developer, finding the right land partner is crucial. ZEALREALTY connected us with premium plots and managed the entire acquisition process professionally."</p>
+            <div class="test-author">
+              <div class="test-avatar">AS</div>
+              <div>
+                <strong>Amit Shah</strong>
+                <span>Director, BuildCorp Developers</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card glass-card">
+            <div class="test-stars">★★★★★</div>
+            <p>"Our housing society's redevelopment was a complex process. ZEALREALTY guided us through every step, ensuring we got maximum benefit from our property."</p>
+            <div class="test-author">
+              <div class="test-avatar">PM</div>
+              <div>
+                <strong>Priya Mehta</strong>
+                <span>Secretary, Shanti CHS, Vashi</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card glass-card">
+            <div class="test-stars">★★★★★</div>
+            <p>"Their deep understanding of Navi Mumbai's real estate market is unmatched. ZEALREALTY's network and expertise helped us close a landmark joint venture deal."</p>
+            <div class="test-author">
+              <div class="test-avatar">VJ</div>
+              <div>
+                <strong>Vinod Joshi</strong>
+                <span>CEO, Goldmark Realty</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="slider-controls">
+          <button class="slider-btn" id="prevBtn">←</button>
+          <button class="slider-btn" id="nextBtn">→</button>
+        </div>
+      </div>
+
+      <!-- Team -->
+      <div class="team-section reveal">
+        <div class="section-label" style="text-align:center; margin-bottom:2rem;">Leadership</div>
+        <div class="team-grid">
+          <div class="team-card glass-card">
+            <div class="team-avatar">
+              <div class="avatar-ring"></div>
+              <div class="avatar-inner">AC</div>
+            </div>
+            <h3>Anwar Choudhary</h3>
+            <span class="team-role">Founder & Managing Director</span>
+            <p>With 40+ years in Navi Mumbai real estate, Anwar has built the region's most trusted land consultancy from ground up.</p>
+            <a href="tel:+917718015434" class="team-contact">+91 7718015434</a>
+          </div>
+          <div class="team-card glass-card">
+            <div class="team-avatar">
+              <div class="avatar-ring"></div>
+              <div class="avatar-inner">ZC</div>
+            </div>
+            <h3>Zahid Choudhary</h3>
+            <span class="team-role">Director — Business Development</span>
+            <p>Driving ZEALREALTY's expansion into new-age redevelopment and developer partnerships across Navi Mumbai.</p>
+            <a href="tel:+919594202024" class="team-contact">+91 9594202024</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Trust Badges -->
+      <div class="trust-badges reveal">
+        <div class="badge-item">
+          <div class="badge-icon">⬡</div>
+          <span>40+ Years Legacy</span>
+        </div>
+        <div class="badge-item">
+          <div class="badge-icon">◈</div>
+          <span>Navi Mumbai Experts</span>
+        </div>
+        <div class="badge-item">
+          <div class="badge-icon">◉</div>
+          <span>RERA Compliant</span>
+        </div>
+        <div class="badge-item">
+          <div class="badge-icon">◆</div>
+          <span>Transparent Dealings</span>
+        </div>
+        <div class="badge-item">
+          <div class="badge-icon">★</div>
+          <span>5-Star Rated</span>
+        </div>
+      </div>
+
+      <!-- Map Placeholder -->
+      <div class="map-section reveal">
+        <div class="map-placeholder glass-card">
+          <div class="map-pin-anim">
+            <div class="map-pin">📍</div>
+            <div class="map-ripple"></div>
+          </div>
+          <div class="map-info">
+            <h3>Navi Mumbai Operations</h3>
+            <p>Serving all of Navi Mumbai — Vashi, Kharghar, Panvel, CBD Belapur, Nerul, Airoli, Ulwe, Taloja & Beyond</p>
+            <div class="location-tags">
+              <span>Vashi</span><span>Kharghar</span><span>Panvel</span><span>Belapur</span>
+              <span>Nerul</span><span>Airoli</span><span>Ulwe</span><span>Taloja</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT SECTION ========== -->
+  <section id="contact">
+    <div class="contact-bg"></div>
+    <div class="section-container">
+      <div class="section-label">Get In Touch</div>
+      <h2 class="section-title reveal" style="text-align:center;">Let's Build Your<br><em>Future Together</em></h2>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="contact-card glass-card">
+            <div class="contact-card-icon">📞</div>
+            <h4>Call Us</h4>
+            <a href="tel:+917718015434">+91 7718015434</a>
+            <span>Anwar Choudhary</span>
+          </div>
+          <div class="contact-card glass-card">
+            <div class="contact-card-icon">📱</div>
+            <h4>Call Us</h4>
+            <a href="tel:+919594202024">+91 9594202024</a>
+            <span>Zahid Choudhary</span>
+          </div>
+          <div class="contact-card glass-card">
+            <div class="contact-card-icon">💬</div>
+            <h4>WhatsApp</h4>
+            <a href="https://wa.me/917718015434" target="_blank">Chat on WhatsApp</a>
+            <span>Quick Response</span>
+          </div>
+          <div class="contact-card glass-card">
+            <div class="contact-card-icon">📍</div>
+            <h4>Location</h4>
+            <span>Navi Mumbai, Maharashtra</span>
+            <span>India</span>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap reveal">
+          <form class="contact-form glass-card" id="contactForm">
+            <h3>Send an Inquiry</h3>
+            <div class="form-group">
+              <input type="text" placeholder="Your Full Name" required />
+              <label>Full Name</label>
+            </div>
+            <div class="form-group">
+              <input type="tel" placeholder="Phone Number" required />
+              <label>Phone</label>
+            </div>
+            <div class="form-group">
+              <input type="email" placeholder="Email Address" />
+              <label>Email</label>
+            </div>
+            <div class="form-group">
+              <select>
+                <option value="">Select Service</option>
+                <option>Land Acquisition</option>
+                <option>Redevelopment Projects</option>
+                <option>Joint Venture</option>
+                <option>Builder Consulting</option>
+                <option>Society Redevelopment</option>
+                <option>Other</option>
+              </select>
+              <label>Service</label>
+            </div>
+            <div class="form-group">
+              <textarea placeholder="Tell us about your property or requirement..." rows="4"></textarea>
+              <label>Message</label>
+            </div>
+            <button type="submit" class="btn-gold form-submit">Send Inquiry →</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer id="footer">
+    <div class="footer-gold-line"></div>
+    <div class="footer-container">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <span class="logo-zeal">ZEAL</span><span class="logo-realty">REALTY</span>
+          </div>
+          <p class="footer-tagline">Building Navi Mumbai's Future.</p>
+          <p class="footer-desc">With 40+ years of expertise, ZEALREALTY is Navi Mumbai's most trusted name in land acquisition, redevelopment, and real estate consulting.</p>
+          <div class="footer-social">
+            <a href="#" class="social-icon" aria-label="LinkedIn">in</a>
+            <a href="#" class="social-icon" aria-label="Instagram">ig</a>
+            <a href="#" class="social-icon" aria-label="Facebook">fb</a>
+            <a href="#" class="social-icon" aria-label="Twitter">tw</a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <h5>Company</h5>
+            <a href="#about">About Us</a>
+            <a href="#vision">Vision & Mission</a>
+            <a href="#trust">Our Team</a>
+            <a href="#">Careers</a>
+          </div>
+          <div class="footer-col">
+            <h5>Services</h5>
+            <a href="#services">Land Acquisition</a>
+            <a href="#services">Redevelopment</a>
+            <a href="#services">Joint Ventures</a>
+            <a href="#services">Advisory</a>
+          </div>
+          <div class="footer-col">
+            <h5>Contact</h5>
+            <a href="tel:+917718015434">+91 7718015434</a>
+            <a href="tel:+919594202024">+91 9594202024</a>
+            <a href="https://wa.me/917718015434">WhatsApp</a>
+            <span>Navi Mumbai, MH</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-gold-line footer-bottom-line"></div>
+        <div class="footer-big-text">ZEALREALTY</div>
+        <div class="footer-legal">
+          <span>© 2024 ZEALREALTY. All Rights Reserved.</span>
+          <span>RERA Registration: Applicable</span>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
